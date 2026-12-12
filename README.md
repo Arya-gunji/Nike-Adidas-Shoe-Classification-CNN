@@ -117,7 +117,28 @@ The CNN model consists of:
 
 ### 8. Model Training Summary
 
-[View Model Training Details](results/model_training.txt)
+```text
+Model: "sequential_1"
+
+Layer (type)                    Output Shape           Param #
+----------------------------------------------------------------
+data_augmentation (Sequential)  (None, 128, 128, 3)    0
+conv2d_3 (Conv2D)               (None, 128, 128, 32)   896
+max_pooling2d_3 (MaxPooling2D)  (None, 64, 64, 32)     0
+conv2d_4 (Conv2D)               (None, 64, 64, 64)     18,496
+max_pooling2d_4 (MaxPooling2D)  (None, 32, 32, 64)     0
+conv2d_5 (Conv2D)               (None, 32, 32, 128)    73,856
+max_pooling2d_5 (MaxPooling2D)  (None, 16, 16, 128)    0
+flatten_1 (Flatten)             (None, 32768)          0
+dense_2 (Dense)                 (None, 128)            4,194,432
+dropout_1 (Dropout)             (None, 128)            0
+dense_3 (Dense)                 (None, 1)              129
+
+Total params: 12,863,429 (49.07 MB)
+Trainable params: 4,287,809 (16.36 MB)
+Non-trainable params: 0 (0.00 B)
+Optimizer params: 8,575,620 (32.71 MB)
+```
 
 ## 📈 Model Evaluation
 
